@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+scikit-learn>=1.6.0
+numpy
+pydantic
+jinja2
+python-multipart

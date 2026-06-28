@@ -1,0 +1,702 @@
+{
+  "ADMINISTRACIÓN PÚBLICA": {
+    "nem": 10,
+    "rank": 40,
+    "lectora": 15,
+    "m1": 25,
+    "m2": 0,
+    "historia": 10,
+    "ciencias": 0,
+    "corte_2025": 736.7
+  },
+  "ANÁLISIS Y GESTIÓN DE PROCESOS PRODUCTIVOS": {
+    "nem": 10,
+    "rank": 40,
+    "lectora": 15,
+    "m1": 25,
+    "m2": 0,
+    "historia": 10,
+    "ciencias": 10,
+    "corte_2025": 506.45
+  },
+  "ANALISTA EN COMPUTACIÓN CIENTÍFICA": {
+    "nem": 10,
+    "rank": 40,
+    "lectora": 10,
+    "m1": 20,
+    "m2": 10,
+    "historia": 0,
+    "ciencias": 10,
+    "corte_2025": 674.1
+  },
+  "ARQUITECTURA": {
+    "nem": 10,
+    "rank": 40,
+    "lectora": 20,
+    "m1": 15,
+    "m2": 0,
+    "historia": 15,
+    "ciencias": 0,
+    "corte_2025": 727.1
+  },
+  "ASTROFÍSICA CON MENCIÓN EN CIENCIA DE DATOS": {
+    "nem": 10,
+    "rank": 40,
+    "lectora": 10,
+    "m1": 10,
+    "m2": 20,
+    "historia": 0,
+    "ciencias": 10,
+    "corte_2025": 723.6
+  },
+  "BACHILLERATO EN CIENCIAS Y HUMANIDADES": {
+    "nem": 10,
+    "rank": 40,
+    "lectora": 20,
+    "m1": 20,
+    "m2": 0,
+    "historia": 10,
+    "ciencias": 10,
+    "corte_2025": 767.8
+  },
+  "BIOQUÍMICA": {
+    "nem": 10,
+    "rank": 40,
+    "lectora": 15,
+    "m1": 20,
+    "m2": 0,
+    "historia": 0,
+    "ciencias": 15,
+    "corte_2025": 812.75
+  },
+  "CONTADOR PÚBLICO Y AUDITOR (DIURNO)": {
+    "nem": 10,
+    "rank": 40,
+    "lectora": 10,
+    "m1": 25,
+    "m2": 5,
+    "historia": 10,
+    "ciencias": 10,
+    "corte_2025": 707.75
+  },
+  "DERECHO": {
+    "nem": 10,
+    "rank": 40,
+    "lectora": 20,
+    "m1": 10,
+    "m2": 0,
+    "historia": 20,
+    "ciencias": 0,
+    "corte_2025": 775.3
+  },
+  "DISEÑO EN COMUNICACIÓN VISUAL": {
+    "nem": 10,
+    "rank": 40,
+    "lectora": 30,
+    "m1": 10,
+    "m2": 0,
+    "historia": 10,
+    "ciencias": 10,
+    "corte_2025": 686.2
+  },
+  "DISEÑO INDUSTRIAL": {
+    "nem": 10,
+    "rank": 40,
+    "lectora": 20,
+    "m1": 20,
+    "m2": 0,
+    "historia": 10,
+    "ciencias": 10,
+    "corte_2025": 664.1
+  },
+  "ENFERMERÍA": {
+    "nem": 10,
+    "rank": 40,
+    "lectora": 15,
+    "m1": 15,
+    "m2": 0,
+    "historia": 0,
+    "ciencias": 20,
+    "corte_2025": 810.75
+  },
+  "GESTIÓN DE PERSONAS": {
+    "nem": 10,
+    "rank": 40,
+    "lectora": 20,
+    "m1": 20,
+    "m2": 0,
+    "historia": 10,
+    "ciencias": 10,
+    "corte_2025": 636.6
+  },
+  "INGENIERÍA CIVIL BIOMÉDICA": {
+    "nem": 25,
+    "rank": 25,
+    "lectora": 10,
+    "m1": 15,
+    "m2": 15,
+    "historia": 0,
+    "ciencias": 10,
+    "corte_2025": 747.9
+  },
+  "INGENIERÍA CIVIL EN AMBIENTE": {
+    "nem": 25,
+    "rank": 25,
+    "lectora": 10,
+    "m1": 15,
+    "m2": 15,
+    "historia": 0,
+    "ciencias": 10,
+    "corte_2025": 653.6
+  },
+  "INGENIERÍA CIVIL EN BIOTECNOLOGÍA": {
+    "nem": 25,
+    "rank": 25,
+    "lectora": 10,
+    "m1": 15,
+    "m2": 15,
+    "historia": 0,
+    "ciencias": 10,
+    "corte_2025": 741.1
+  },
+  "INGENIERÍA CIVIL EN ELECTRICIDAD": {
+    "nem": 25,
+    "rank": 25,
+    "lectora": 10,
+    "m1": 15,
+    "m2": 15,
+    "historia": 0,
+    "ciencias": 10,
+    "corte_2025": 762.6
+  },
+  "INGENIERÍA CIVIL EN GEOMENSURA Y GEOMÁTICA": {
+    "nem": 25,
+    "rank": 25,
+    "lectora": 10,
+    "m1": 15,
+    "m2": 15,
+    "historia": 0,
+    "ciencias": 10,
+    "corte_2025": 678.45
+  },
+  "INGENIERÍA CIVIL INDUSTRIAL": {
+    "nem": 25,
+    "rank": 25,
+    "lectora": 10,
+    "m1": 15,
+    "m2": 15,
+    "historia": 0,
+    "ciencias": 10,
+    "corte_2025": 805.9
+  },
+  "INGENIERÍA CIVIL EN MECÁNICA": {
+    "nem": 25,
+    "rank": 25,
+    "lectora": 10,
+    "m1": 15,
+    "m2": 15,
+    "historia": 0,
+    "ciencias": 10,
+    "corte_2025": 755.15
+  },
+  "INGENIERÍA CIVIL EN METALURGIA": {
+    "nem": 25,
+    "rank": 25,
+    "lectora": 10,
+    "m1": 15,
+    "m2": 15,
+    "historia": 0,
+    "ciencias": 10,
+    "corte_2025": 743.2
+  },
+  "INGENIERÍA CIVIL EN MINAS": {
+    "nem": 25,
+    "rank": 25,
+    "lectora": 10,
+    "m1": 15,
+    "m2": 15,
+    "historia": 0,
+    "ciencias": 10,
+    "corte_2025": 784.45
+  },
+  "INGENIERÍA CIVIL EN OBRAS CIVILES": {
+    "nem": 25,
+    "rank": 25,
+    "lectora": 10,
+    "m1": 15,
+    "m2": 15,
+    "historia": 0,
+    "ciencias": 10,
+    "corte_2025": 732.45
+  },
+  "INGENIERÍA CIVIL EN QUÍMICA": {
+    "nem": 25,
+    "rank": 25,
+    "lectora": 10,
+    "m1": 15,
+    "m2": 15,
+    "historia": 0,
+    "ciencias": 10,
+    "corte_2025": 745.15
+  },
+  "INGENIERÍA CIVIL EN TELEMÁTICA": {
+    "nem": 25,
+    "rank": 25,
+    "lectora": 10,
+    "m1": 15,
+    "m2": 15,
+    "historia": 0,
+    "ciencias": 10,
+    "corte_2025": 689.8
+  },
+  "INGENIERÍA CIVIL EN TERRITORIO Y MEDIOAMBIENTE": {
+    "nem": 25,
+    "rank": 25,
+    "lectora": 10,
+    "m1": 15,
+    "m2": 15,
+    "historia": 0,
+    "ciencias": 10,
+    "corte_2025": 604.35
+  },
+  "INGENIERÍA CIVIL MECATRÓNICA": {
+    "nem": 25,
+    "rank": 25,
+    "lectora": 10,
+    "m1": 15,
+    "m2": 15,
+    "historia": 0,
+    "ciencias": 10,
+    "corte_2025": 728.95
+  },
+  "INGENIERÍA COMERCIAL": {
+    "nem": 10,
+    "rank": 40,
+    "lectora": 10,
+    "m1": 25,
+    "m2": 5,
+    "historia": 10,
+    "ciencias": 10,
+    "corte_2025": 741.75
+  },
+  "INGENIERÍA DE ALIMENTOS": {
+    "nem": 10,
+    "rank": 40,
+    "lectora": 15,
+    "m1": 20,
+    "m2": 5,
+    "historia": 0,
+    "ciencias": 10,
+    "corte_2025": 561.1
+  },
+  "INGENIERÍA DE EJECUCIÓN EN CLIMATIZACIÓN": {
+    "nem": 25,
+    "rank": 25,
+    "lectora": 10,
+    "m1": 20,
+    "m2": 10,
+    "historia": 0,
+    "ciencias": 10,
+    "corte_2025": 593.9
+  },
+  "INGENIERÍA DE EJECUCIÓN EN COMPUTACIÓN E INFORMÁTICA": {
+    "nem": 25,
+    "rank": 25,
+    "lectora": 15,
+    "m1": 10,
+    "m2": 15,
+    "historia": 0,
+    "ciencias": 10,
+    "corte_2025": 750.25
+  },
+  "INGENIERÍA DE EJECUCIÓN EN ELECTRICIDAD": {
+    "nem": 25,
+    "rank": 25,
+    "lectora": 10,
+    "m1": 20,
+    "m2": 10,
+    "historia": 0,
+    "ciencias": 10,
+    "corte_2025": 727.0
+  },
+  "INGENIERÍA DE EJECUCIÓN INDUSTRIAL": {
+    "nem": 25,
+    "rank": 25,
+    "lectora": 10,
+    "m1": 20,
+    "m2": 10,
+    "historia": 0,
+    "ciencias": 10,
+    "corte_2025": 728.55
+  },
+  "INGENIERÍA DE EJECUCIÓN EN MECÁNICA": {
+    "nem": 25,
+    "rank": 25,
+    "lectora": 10,
+    "m1": 20,
+    "m2": 10,
+    "historia": 0,
+    "ciencias": 10,
+    "corte_2025": 701.4
+  },
+  "INGENIERÍA DE EJECUCIÓN EN METALURGIA": {
+    "nem": 25,
+    "rank": 25,
+    "lectora": 10,
+    "m1": 20,
+    "m2": 10,
+    "historia": 0,
+    "ciencias": 10,
+    "corte_2025": 697.0
+  },
+  "INGENIERÍA DE EJECUCIÓN EN MINAS": {
+    "nem": 25,
+    "rank": 25,
+    "lectora": 10,
+    "m1": 20,
+    "m2": 10,
+    "historia": 0,
+    "ciencias": 10,
+    "corte_2025": 720.5
+  },
+  "INGENIERÍA DE EJECUCIÓN EN QUÍMICA": {
+    "nem": 25,
+    "rank": 25,
+    "lectora": 10,
+    "m1": 20,
+    "m2": 10,
+    "historia": 0,
+    "ciencias": 10,
+    "corte_2025": 634.25
+  },
+  "INGENIERÍA EN AGRONEGOCIOS": {
+    "nem": 10,
+    "rank": 40,
+    "lectora": 15,
+    "m1": 25,
+    "m2": 0,
+    "historia": 10,
+    "ciencias": 10,
+    "corte_2025": 625.1
+  },
+  "INGENIERÍA ESTADÍSTICA": {
+    "nem": 10,
+    "rank": 40,
+    "lectora": 10,
+    "m1": 20,
+    "m2": 10,
+    "historia": 0,
+    "ciencias": 10,
+    "corte_2025": 709.5
+  },
+  "INGENIERÍA FÍSICA": {
+    "nem": 10,
+    "rank": 40,
+    "lectora": 10,
+    "m1": 15,
+    "m2": 15,
+    "historia": 0,
+    "ciencias": 10,
+    "corte_2025": 668.55
+  },
+  "INGENIERÍA MATEMÁTICA": {
+    "nem": 10,
+    "rank": 40,
+    "lectora": 10,
+    "m1": 20,
+    "m2": 10,
+    "historia": 0,
+    "ciencias": 10,
+    "corte_2025": 694.5
+  },
+  "KINESIOLOGÍA": {
+    "nem": 10,
+    "rank": 40,
+    "lectora": 15,
+    "m1": 15,
+    "m2": 0,
+    "historia": 0,
+    "ciencias": 20,
+    "corte_2025": 764.3
+  },
+  "LICENCIATURA EN CIENCIAS DE LA ACTIVIDAD FÍSICA / ENTRENADOR DEPORTIVO": {
+    "nem": 10,
+    "rank": 40,
+    "lectora": 15,
+    "m1": 15,
+    "m2": 0,
+    "historia": 0,
+    "ciencias": 20,
+    "corte_2025": 662.3
+  },
+  "LICENCIATURA EN CIENCIAS DE LA ACTIVIDAD FÍSICA / TERAPEUTA EN ACTIVIDAD FÍSICA Y SALUD": {
+    "nem": 10,
+    "rank": 40,
+    "lectora": 15,
+    "m1": 15,
+    "m2": 0,
+    "historia": 0,
+    "ciencias": 20,
+    "corte_2025": 478.7
+  },
+  "LICENCIATURA EN ESTUDIOS INTERNACIONALES": {
+    "nem": 10,
+    "rank": 40,
+    "lectora": 20,
+    "m1": 10,
+    "m2": 0,
+    "historia": 20,
+    "ciencias": 0,
+    "corte_2025": 790.4
+  },
+  "LICENCIATURA EN HISTORIA": {
+    "nem": 10,
+    "rank": 40,
+    "lectora": 20,
+    "m1": 10,
+    "m2": 0,
+    "historia": 20,
+    "ciencias": 0,
+    "corte_2025": 666.1
+  },
+  "LICENCIATURA EN LINGUÍSTICA APLICADA A LA TRADUCCIÓN INGLÉS - JAPONÉS E INGLÉS PORTUGUÉS": {
+    "nem": 10,
+    "rank": 40,
+    "lectora": 30,
+    "m1": 10,
+    "m2": 0,
+    "historia": 10,
+    "ciencias": 0,
+    "corte_2025": 770.7
+  },
+  "MEDICINA": {
+    "nem": 10,
+    "rank": 40,
+    "lectora": 15,
+    "m1": 15,
+    "m2": 0,
+    "historia": 0,
+    "ciencias": 20,
+    "corte_2025": 937.8
+  },
+  "OBSTETRICIA Y PUERICULTURA": {
+    "nem": 10,
+    "rank": 40,
+    "lectora": 15,
+    "m1": 15,
+    "m2": 0,
+    "historia": 0,
+    "ciencias": 20,
+    "corte_2025": 785.85
+  },
+  "PEDAGOGÍA EN CASTELLANO": {
+    "nem": 10,
+    "rank": 40,
+    "lectora": 30,
+    "m1": 10,
+    "m2": 0,
+    "historia": 10,
+    "ciencias": 0,
+    "corte_2025": 659.6
+  },
+  "PEDAGOGÍA EN EDUCACIÓN FÍSICA": {
+    "nem": 10,
+    "rank": 40,
+    "lectora": 15,
+    "m1": 15,
+    "m2": 0,
+    "historia": 0,
+    "ciencias": 20,
+    "corte_2025": 621.6
+  },
+  "PEDAGOGÍA EN EDUCACIÓN GENERAL BÁSICA": {
+    "nem": 10,
+    "rank": 40,
+    "lectora": 20,
+    "m1": 20,
+    "m2": 0,
+    "historia": 10,
+    "ciencias": 10,
+    "corte_2025": 662.1
+  },
+  "PEDAGOGÍA EN FILOSOFÍA": {
+    "nem": 10,
+    "rank": 40,
+    "lectora": 30,
+    "m1": 10,
+    "m2": 0,
+    "historia": 10,
+    "ciencias": 0,
+    "corte_2025": 598.4
+  },
+  "PEDAGOGÍA EN FÍSICA Y MATEMÁTICA": {
+    "nem": 10,
+    "rank": 40,
+    "lectora": 10,
+    "m1": 20,
+    "m2": 10,
+    "historia": 0,
+    "ciencias": 10,
+    "corte_2025": 582.5
+  },
+  "PEDAGOGÍA EN HISTORIA Y CIENCIAS SOCIALES": {
+    "nem": 10,
+    "rank": 40,
+    "lectora": 20,
+    "m1": 10,
+    "m2": 0,
+    "historia": 20,
+    "ciencias": 0,
+    "corte_2025": 690.5
+  },
+  "PEDAGOGÍA EN INGLÉS": {
+    "nem": 10,
+    "rank": 40,
+    "lectora": 30,
+    "m1": 10,
+    "m2": 0,
+    "historia": 10,
+    "ciencias": 0,
+    "corte_2025": 702.1
+  },
+  "PEDAGOGÍA EN MATEMÁTICA Y COMPUTACIÓN": {
+    "nem": 10,
+    "rank": 40,
+    "lectora": 10,
+    "m1": 20,
+    "m2": 10,
+    "historia": 0,
+    "ciencias": 10,
+    "corte_2025": 537.6
+  },
+  "PEDAGOGÍA EN QUÍMICA Y BIOLOGÍA": {
+    "nem": 10,
+    "rank": 40,
+    "lectora": 15,
+    "m1": 20,
+    "m2": 0,
+    "historia": 0,
+    "ciencias": 15,
+    "corte_2025": 631.9
+  },
+  "PERIODISMO": {
+    "nem": 10,
+    "rank": 40,
+    "lectora": 30,
+    "m1": 10,
+    "m2": 0,
+    "historia": 10,
+    "ciencias": 0,
+    "corte_2025": 700.3
+  },
+  "PSICOLOGÍA": {
+    "nem": 10,
+    "rank": 40,
+    "lectora": 25,
+    "m1": 15,
+    "m2": 0,
+    "historia": 10,
+    "ciencias": 0,
+    "corte_2025": 810.5
+  },
+  "PUBLICIDAD": {
+    "nem": 10,
+    "rank": 40,
+    "lectora": 30,
+    "m1": 10,
+    "m2": 0,
+    "historia": 10,
+    "ciencias": 10,
+    "corte_2025": 684.3
+  },
+  "QUÍMICA": {
+    "nem": 10,
+    "rank": 40,
+    "lectora": 15,
+    "m1": 20,
+    "m2": 0,
+    "historia": 0,
+    "ciencias": 15,
+    "corte_2025": 749.9
+  },
+  "QUÍMICA Y FARMACIA": {
+    "nem": 10,
+    "rank": 40,
+    "lectora": 15,
+    "m1": 20,
+    "m2": 0,
+    "historia": 0,
+    "ciencias": 15,
+    "corte_2025": 861.45
+  },
+  "TÉCNICO UNIVERSITARIO EN ANÁLISIS QUÍMICO Y FÍSICO": {
+    "nem": 10,
+    "rank": 40,
+    "lectora": 15,
+    "m1": 20,
+    "m2": 0,
+    "historia": 0,
+    "ciencias": 15,
+    "corte_2025": 556.75
+  },
+  "TECNOLOGÍA EN ALIMENTOS": {
+    "nem": 10,
+    "rank": 40,
+    "lectora": 15,
+    "m1": 25,
+    "m2": 0,
+    "historia": 10,
+    "ciencias": 10,
+    "corte_2025": 457.5
+  },
+  "TECNOLOGÍA EN AUTOMATIZACIÓN INDUSTRIAL": {
+    "nem": 10,
+    "rank": 40,
+    "lectora": 15,
+    "m1": 25,
+    "m2": 0,
+    "historia": 10,
+    "ciencias": 10,
+    "corte_2025": 633.1
+  },
+  "TECNOLOGÍA EN CONSTRUCCIONES": {
+    "nem": 10,
+    "rank": 40,
+    "lectora": 15,
+    "m1": 25,
+    "m2": 0,
+    "historia": 10,
+    "ciencias": 10,
+    "corte_2025": 462.45
+  },
+  "TECNOLOGÍA EN MANTENIMIENTO INDUSTRIAL": {
+    "nem": 10,
+    "rank": 40,
+    "lectora": 15,
+    "m1": 25,
+    "m2": 0,
+    "historia": 10,
+    "ciencias": 10,
+    "corte_2025": 555.6
+  },
+  "TECNOLOGÍA EN TELECOMUNICACIONES": {
+    "nem": 10,
+    "rank": 40,
+    "lectora": 15,
+    "m1": 25,
+    "m2": 0,
+    "historia": 10,
+    "ciencias": 10,
+    "corte_2025": 592.5
+  },
+  "TERAPIA OCUPACIONAL": {
+    "nem": 10,
+    "rank": 40,
+    "lectora": 20,
+    "m1": 10,
+    "m2": 0,
+    "historia": 0,
+    "ciencias": 20,
+    "corte_2025": 710.5
+  }
+}

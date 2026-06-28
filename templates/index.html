@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador de Admisión USACH</title>
+    <link href="{{ url_for('static', path='/style.css') }}" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <h2>Simulador de Admisión</h2>
+        <div class="subtitle">Análisis Predictivo de Selección — USACH</div>
+        <form id="calcForm">
+            <div class="form-group">
+                <label for="carrera">Carrera a postular:</label>
+                <input type="text" id="searchCarrera" placeholder="🔍 Escribe para filtrar carreras..." style="margin-bottom: 8px;">
+                <select id="carrera" name="carrera" required>
+                    <option value="" disabled selected>Selecciona una carrera...</option>
+                    <option value="ADMINISTRACIÓN PÚBLICA">ADMINISTRACIÓN PÚBLICA</option>
+                    <option value="ANALISTA EN COMPUTACIÓN CIENTÍFICA">ANALISTA EN COMPUTACIÓN CIENTÍFICA</option>
+                    <option value="ANÁLISIS Y GESTIÓN DE PROCESOS PRODUCTIVOS">ANÁLISIS Y GESTIÓN DE PROCESOS PRODUCTIVOS</option>
+                    <option value="ARQUITECTURA">ARQUITECTURA</option>
+                    <option value="ASTROFÍSICA CON MENCIÓN EN CIENCIA DE DATOS">ASTROFÍSICA CON MENCIÓN EN CIENCIA DE DATOS</option>
+                    <option value="BACHILLERATO EN CIENCIAS Y HUMANIDADES">BACHILLERATO EN CIENCIAS Y HUMANIDADES</option>
+                    <option value="BIOQUÍMICA">BIOQUÍMICA</option>
+                    <option value="CONTADOR PÚBLICO Y AUDITOR (DIURNO)">CONTADOR PÚBLICO Y AUDITOR (DIURNO)</option>
+                    <option value="DERECHO">DERECHO</option>
+                    <option value="DISEÑO EN COMUNICACIÓN VISUAL">DISEÑO EN COMUNICACIÓN VISUAL</option>
+                    <option value="DISEÑO INDUSTRIAL">DISEÑO INDUSTRIAL</option>
+                    <option value="ENFERMERÍA">ENFERMERÍA</option>
+                    <option value="GESTIÓN DE PERSONAS">GESTIÓN DE PERSONAS</option>
+                    <option value="INGENIERÍA CIVIL BIOMÉDICA">INGENIERÍA CIVIL BIOMÉDICA</option>
+                    <option value="INGENIERÍA CIVIL EN AMBIENTE">INGENIERÍA CIVIL EN AMBIENTE</option>
+                    <option value="INGENIERÍA CIVIL EN BIOTECNOLOGÍA">INGENIERÍA CIVIL EN BIOTECNOLOGÍA</option>
+                    <option value="INGENIERÍA CIVIL EN ELECTRICIDAD">INGENIERÍA CIVIL EN ELECTRICIDAD</option>
+                    <option value="INGENIERÍA CIVIL EN GEOMENSURA Y GEOMÁTICA">INGENIERÍA CIVIL EN GEOMENSURA Y GEOMÁTICA</option>
+                    <option value="INGENIERÍA CIVIL EN MECÁNICA">INGENIERÍA CIVIL EN MECÁNICA</option>
+                    <option value="INGENIERÍA CIVIL EN METALURGIA">INGENIERÍA CIVIL EN METALURGIA</option>
+                    <option value="INGENIERÍA CIVIL EN MINAS">INGENIERÍA CIVIL EN MINAS</option>
+                    <option value="INGENIERÍA CIVIL EN OBRAS CIVILES">INGENIERÍA CIVIL EN OBRAS CIVILES</option>
+                    <option value="INGENIERÍA CIVIL EN QUÍMICA">INGENIERÍA CIVIL EN QUÍMICA</option>
+                    <option value="INGENIERÍA CIVIL EN TELEMÁTICA">INGENIERÍA CIVIL EN TELEMÁTICA</option>
+                    <option value="INGENIERÍA CIVIL EN TERRITORIO Y MEDIOAMBIENTE">INGENIERÍA CIVIL EN TERRITORIO Y MEDIOAMBIENTE</option>
+                    <option value="INGENIERÍA CIVIL INDUSTRIAL">INGENIERÍA CIVIL INDUSTRIAL</option>
+                    <option value="INGENIERÍA CIVIL MECATRÓNICA">INGENIERÍA CIVIL MECATRÓNICA</option>
+                    <option value="INGENIERÍA COMERCIAL">INGENIERÍA COMERCIAL</option>
+                    <option value="INGENIERÍA DE ALIMENTOS">INGENIERÍA DE ALIMENTOS</option>
+                    <option value="INGENIERÍA DE EJECUCIÓN EN CLIMATIZACIÓN">INGENIERÍA DE EJECUCIÓN EN CLIMATIZACIÓN</option>
+                    <option value="INGENIERÍA DE EJECUCIÓN EN COMPUTACIÓN E INFORMÁTICA">INGENIERÍA DE EJECUCIÓN EN COMPUTACIÓN E INFORMÁTICA</option>
+                    <option value="INGENIERÍA DE EJECUCIÓN EN ELECTRICIDAD">INGENIERÍA DE EJECUCIÓN EN ELECTRICIDAD</option>
+                    <option value="INGENIERÍA DE EJECUCIÓN EN MECÁNICA">INGENIERÍA DE EJECUCIÓN EN MECÁNICA</option>
+                    <option value="INGENIERÍA DE EJECUCIÓN EN METALURGIA">INGENIERÍA DE EJECUCIÓN EN METALURGIA</option>
+                    <option value="INGENIERÍA DE EJECUCIÓN EN MINAS">INGENIERÍA DE EJECUCIÓN EN MINAS</option>
+                    <option value="INGENIERÍA DE EJECUCIÓN EN QUÍMICA">INGENIERÍA DE EJECUCIÓN EN QUÍMICA</option>
+                    <option value="INGENIERÍA DE EJECUCIÓN INDUSTRIAL">INGENIERÍA DE EJECUCIÓN INDUSTRIAL</option>
+                    <option value="INGENIERÍA EN AGRONEGOCIOS">INGENIERÍA EN AGRONEGOCIOS</option>
+                    <option value="INGENIERÍA ESTADÍSTICA">INGENIERÍA ESTADÍSTICA</option>
+                    <option value="INGENIERÍA FÍSICA">INGENIERÍA FÍSICA</option>
+                    <option value="INGENIERÍA MATEMÁTICA">INGENIERÍA MATEMÁTICA</option>
+                    <option value="KINESIOLOGÍA">KINESIOLOGÍA</option>
+                    <option value="LICENCIATURA EN CIENCIAS DE LA ACTIVIDAD FÍSICA / ENTRENADOR DEPORTIVO">LICENCIATURA EN CIENCIAS DE LA ACTIVIDAD FÍSICA / ENTRENADOR DEPORTIVO</option>
+                    <option value="LICENCIATURA EN CIENCIAS DE LA ACTIVIDAD FÍSICA / TERAPEUTA EN ACTIVIDAD FÍSICA Y SALUD">LICENCIATURA EN CIENCIAS DE LA ACTIVIDAD FÍSICA / TERAPEUTA EN ACTIVIDAD FÍSICA Y SALUD</option>
+                    <option value="LICENCIATURA EN ESTUDIOS INTERNACIONALES">LICENCIATURA EN ESTUDIOS INTERNACIONALES</option>
+                    <option value="LICENCIATURA EN HISTORIA">LICENCIATURA EN HISTORIA</option>
+                    <option value="LICENCIATURA EN LINGUÍSTICA APLICADA A LA TRADUCCIÓN INGLÉS - JAPONÉS E INGLÉS PORTUGUÉS">LICENCIATURA EN LINGUÍSTICA APLICADA A LA TRADUCCIÓN INGLÉS - JAPONÉS E INGLÉS PORTUGUÉS</option>
+                    <option value="MEDICINA">MEDICINA</option>
+                    <option value="OBSTETRICIA Y PUERICULTURA">OBSTETRICIA Y PUERICULTURA</option>
+                    <option value="PEDAGOGÍA EN CASTELLANO">PEDAGOGÍA EN CASTELLANO</option>
+                    <option value="PEDAGOGÍA EN EDUCACIÓN FÍSICA">PEDAGOGÍA EN EDUCACIÓN FÍSICA</option>
+                    <option value="PEDAGOGÍA EN EDUCACIÓN GENERAL BÁSICA">PEDAGOGÍA EN EDUCACIÓN GENERAL BÁSICA</option>
+                    <option value="PEDAGOGÍA EN FILOSOFÍA">PEDAGOGÍA EN FILOSOFÍA</option>
+                    <option value="PEDAGOGÍA EN FÍSICA Y MATEMÁTICA">PEDAGOGÍA EN FÍSICA Y MATEMÁTICA</option>
+                    <option value="PEDAGOGÍA EN HISTORIA Y CIENCIAS SOCIALES">PEDAGOGÍA EN HISTORIA Y CIENCIAS SOCIALES</option>
+                    <option value="PEDAGOGÍA EN INGLÉS">PEDAGOGÍA EN INGLÉS</option>
+                    <option value="PEDAGOGÍA EN MATEMÁTICA Y COMPUTACIÓN">PEDAGOGÍA EN MATEMÁTICA Y COMPUTACIÓN</option>
+                    <option value="PEDAGOGÍA EN QUÍMICA Y BIOLOGÍA">PEDAGOGÍA EN QUÍMICA Y BIOLOGÍA</option>
+                    <option value="PERIODISMO">PERIODISMO</option>
+                    <option value="PSICOLOGÍA">PSICOLOGÍA</option>
+                    <option value="PUBLICIDAD">PUBLICIDAD</option>
+                    <option value="QUÍMICA">QUÍMICA</option>
+                    <option value="QUÍMICA Y FARMACIA">QUÍMICA Y FARMACIA</option>
+                    <option value="TECNOLOGÍA EN ALIMENTOS">TECNOLOGÍA EN ALIMENTOS</option>
+                    <option value="TECNOLOGÍA EN AUTOMATIZACIÓN INDUSTRIAL">TECNOLOGÍA EN AUTOMATIZACIÓN INDUSTRIAL</option>
+                    <option value="TECNOLOGÍA EN CONSTRUCCIONES">TECNOLOGÍA EN CONSTRUCCIONES</option>
+                    <option value="TECNOLOGÍA EN MANTENIMIENTO INDUSTRIAL">TECNOLOGÍA EN MANTENIMIENTO INDUSTRIAL</option>
+                    <option value="TECNOLOGÍA EN TELECOMUNICACIONES">TECNOLOGÍA EN TELECOMUNICACIONES</option>
+                    <option value="TERAPIA OCUPACIONAL">TERAPIA OCUPACIONAL</option>
+                    <option value="TÉCNICO UNIVERSITARIO EN ANÁLISIS QUÍMICO Y FÍSICO">TÉCNICO UNIVERSITARIO EN ANÁLISIS QUÍMICO Y FÍSICO</option>
+                </select>
+            </div>
+
+            <!-- Panel dinámico de requisitos de la carrera -->
+            <div id="requirementsCard" class="req-card" style="display: none;"></div>
+
+            <div class="form-grid">
+                <div class="form-group">
+                    <label for="nem">Nota NEM (4.0 - 7.0):</label>
+                    <input type="number" id="nem" name="nem" step="0.01" min="4.0" max="7.0" required placeholder="Ej: 6.2">
+                </div>
+
+                <div class="form-group">
+                    <label for="rank">Grupo de Ranking:</label>
+                    <select id="rank" name="rank" required>
+                        <option value="1">Grupo 1 (Superior al promedio)</option>
+                        <option value="2">Grupo 2</option>
+                        <option value="3">Grupo 3</option>
+                        <option value="4">Grupo 4 (Inferior al promedio)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="paes_lectora">C. Lectora:</label>
+                    <input type="number" id="paes_lectora" name="paes_lectora" min="150" max="1000" required placeholder="Ej: 650">
+                </div>
+
+                <div class="form-group">
+                    <label for="paes_m1">Matemática 1 (M1):</label>
+                    <input type="number" id="paes_m1" name="paes_m1" min="150" max="1000" required placeholder="Ej: 710">
+                </div>
+
+                <div class="form-group">
+                    <label for="paes_m2">Matemática 2 (M2): <span id="badge_m2" class="badge-optional">Opcional</span></label>
+                    <input type="number" id="paes_m2" name="paes_m2" min="150" max="1000" value="150" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="paes_ciencias">Ciencias: <span id="badge_ciencias" class="badge-optional">Opcional</span></label>
+                    <input type="number" id="paes_ciencias" name="paes_ciencias" min="150" max="1000" value="150" required>
+                </div>
+
+                <div class="form-group" id="group_historia" style="grid-column: span 2;">
+                    <label for="paes_historia">Historia y Ciencias Sociales: <span id="badge_historia" class="badge-optional">Opcional</span></label>
+                    <input type="number" id="paes_historia" name="paes_historia" min="150" max="1000" value="150" required>
+                </div>
+            </div>
+
+            <button type="submit">Calcular Probabilidad</button>
+        </form>
+        <div id="resultBox" class="result"></div>
+    </div>
+
+    <!-- Inyección segura de datos JSON desde el servidor -->
+    <script id="careers-data" type="application/json">{{ careers_weights | tojson | safe }}</script>
+    <script>
+        // Datos de ponderaciones inyectados desde el servidor (método seguro)
+        const careersWeights = JSON.parse(document.getElementById('careers-data').textContent);
+        const carreraSelect = document.getElementById('carrera');
+        const reqCard = document.getElementById('requirementsCard');
+
+        carreraSelect.addEventListener('change', () => {
+            const selected = carreraSelect.value;
+            const w = careersWeights[selected];
+            if (!w) {
+                reqCard.style.display = 'none';
+                return;
+            }
+
+            reqCard.style.display = 'block';
+            let electiveText = "";
+            if (w.historia > 0 && w.ciencias > 0) {
+                electiveText = `Hist. ó Cie. (${w.historia}%)`;
+            } else if (w.historia > 0) {
+                electiveText = `Historia (${w.historia}%)`;
+            } else if (w.ciencias > 0) {
+                electiveText = `Ciencias (${w.ciencias}%)`;
+            } else {
+                electiveText = `-`;
+            }
+
+            reqCard.innerHTML = `
+                <div class="req-title">Ponderaciones de Admisión Real: ${selected}</div>
+                <div class="req-grid">
+                    <div class="req-item">
+                        <div class="req-item-label">NEM</div>
+                        <div class="req-item-val">${w.nem}%</div>
+                    </div>
+                    <div class="req-item">
+                        <div class="req-item-label">Ranking</div>
+                        <div class="req-item-val">${w.rank}%</div>
+                    </div>
+                    <div class="req-item">
+                        <div class="req-item-label">C. Lectora</div>
+                        <div class="req-item-val">${w.lectora}%</div>
+                    </div>
+                    <div class="req-item">
+                        <div class="req-item-label">Matemática M1</div>
+                        <div class="req-item-val">${w.m1}%</div>
+                    </div>
+                    <div class="req-item">
+                        <div class="req-item-label">Matemática M2</div>
+                        <div class="req-item-val">${w.m2 > 0 ? w.m2 + '%' : '-'}</div>
+                    </div>
+                    <div class="req-item">
+                        <div class="req-item-label">Electiva</div>
+                        <div class="req-item-val">${electiveText}</div>
+                    </div>
+                </div>
+            `;
+
+            // Actualizar insignias y requerimientos en el formulario
+            updateBadge('m2', w.m2);
+            if (w.historia > 0 && w.ciencias > 0) {
+                updateBadge('ciencias', w.ciencias, 'Electiva');
+                updateBadge('historia', w.historia, 'Electiva');
+            } else {
+                updateBadge('ciencias', w.ciencias);
+                updateBadge('historia', w.historia);
+            }
+        });
+
+        function updateBadge(id, weight, customText = null) {
+            const badge = document.getElementById('badge_' + id);
+            const input = document.getElementById('paes_' + id);
+            if (weight > 0) {
+                badge.className = "badge-required";
+                badge.textContent = customText ? `${customText} (${weight}%)` : `Requerida (${weight}%)`;
+                input.required = true;
+            } else {
+                badge.className = "badge-optional";
+                badge.textContent = "Opcional";
+                input.required = false;
+            }
+        }
+
+        document.getElementById('calcForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const formData = new FormData(e.target);
+
+            let response, data;
+            try {
+                response = await fetch('/predict', {
+                    method: 'POST',
+                    body: formData
+                });
+                if (!response.ok) {
+                    throw new Error(`Error del servidor: ${response.status} ${response.statusText}`);
+                }
+                data = await response.json();
+            } catch (err) {
+                const resultBox = document.getElementById('resultBox');
+                resultBox.style.display = 'block';
+                resultBox.className = 'result rechazado';
+                resultBox.innerHTML = `<div class="result-title">⚠️ Error al calcular</div><p>${err.message}</p>`;
+                return;
+            }
+
+            const resultBox = document.getElementById('resultBox');
+            resultBox.style.display = 'block';
+
+            const brecha = (data.puntaje_ponderado - data.puntaje_corte).toFixed(2);
+            const brechaText = brecha >= 0 ? `+${brecha}` : `${brecha}`;
+            const barPercent = Math.max(10, Math.min(100, (data.puntaje_ponderado / 1000) * 100));
+
+            let htmlContent = "";
+            if (data.admitido === "SÍ") {
+                resultBox.className = "result admitido";
+                htmlContent = `
+                    <div class="result-title">✅ ¡POSTULACIÓN ADMITIDA!</div>
+                    <div style="text-align: center; margin-bottom: 10px;">
+                        <span class="badge-segment">Perfil: ${data.perfil}</span>
+                    </div>
+                    <div class="comparison-bar">
+                        <div class="comparison-fill admitido" style="width: ${barPercent}%"></div>
+                    </div>
+                    <div class="result-detail">
+                        <p><strong>Tu Puntaje Ponderado:</strong> <span>${data.puntaje_ponderado} ptos</span></p>
+                        <p><strong>Corte de la Carrera:</strong> <span>${data.puntaje_corte} ptos</span></p>
+                        <p><strong>Diferencia (Brecha):</strong> <span style="color: var(--admit-text); font-weight: bold;">${brechaText} ptos</span></p>
+                    </div>
+                `;
+            } else {
+                resultBox.className = "result rechazado";
+                let alertHtml = "";
+                if (data.alerta_fuga) {
+                    alertHtml = `
+                        <div class="badge-alert">
+                            <span>⚠️</span>
+                            <span><strong>Alerta:</strong> Candidato apto para postular a Cupo Explora de la Universidad.</span>
+                        </div>
+                    `;
+                } else if (data.advertencia_modelo) {
+                    alertHtml = `
+                        <div class="badge-alert" style="background-color: var(--warning-bg); border-color: var(--warning-border); color: var(--warning-text);">
+                            <span>⚠️</span>
+                            <span><strong>Aviso de Perfil:</strong> El modelo IA estimó Admisión (Perfil: ${data.perfil}) por tu buen historial escolar, pero tu puntaje ponderado real no alcanza el corte histórico.</span>
+                        </div>
+                    `;
+                }
+                htmlContent = `
+                    <div class="result-title">❌ POSTULACIÓN RECHAZADA</div>
+                    <div style="text-align: center; margin-bottom: 10px;">
+                        <span class="badge-segment">Perfil: ${data.perfil}</span>
+                    </div>
+                    <div class="comparison-bar">
+                        <div class="comparison-fill rechazado" style="width: ${barPercent}%"></div>
+                    </div>
+                    <div class="result-detail">
+                        <p><strong>Tu Puntaje Ponderado:</strong> <span>${data.puntaje_ponderado} ptos</span></p>
+                        <p><strong>Corte de la Carrera:</strong> <span>${data.puntaje_corte} ptos</span></p>
+                        <p><strong>Diferencia (Brecha):</strong> <span style="color: var(--reject-text); font-weight: bold;">${brechaText} ptos</span></p>
+                    </div>
+                    ${alertHtml}
+                `;
+            }
+            resultBox.innerHTML = htmlContent;
+        });
+
+        // Filtrado dinámico de carreras con soporte para ignorar acentos
+        const searchCarrera = document.getElementById('searchCarrera');
+        const originalOptions = Array.from(carreraSelect.options);
+
+        searchCarrera.addEventListener('input', (e) => {
+            const filter = e.target.value.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+            
+            // Guardar el valor seleccionado actual
+            const selectedValue = carreraSelect.value;
+            
+            carreraSelect.innerHTML = '';
+            
+            // Mantener la opción por defecto
+            carreraSelect.appendChild(originalOptions[0]);
+            
+            let matchedAny = false;
+            originalOptions.slice(1).forEach(option => {
+                const text = option.textContent.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+                if (text.includes(filter)) {
+                    carreraSelect.appendChild(option);
+                    if (option.value === selectedValue) {
+                        option.selected = true;
+                    }
+                    matchedAny = true;
+                }
+            });
+            
+            // Si la opción seleccionada ya no está filtrada, resetear select a la opción por defecto
+            if (selectedValue && !Array.from(carreraSelect.options).some(opt => opt.value === selectedValue)) {
+                carreraSelect.value = "";
+                reqCard.style.display = 'none';
+            }
+        });
+    </script>
+</body>
+
+</html>
